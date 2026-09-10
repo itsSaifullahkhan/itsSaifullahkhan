@@ -4,7 +4,6 @@
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=itsSaifullahkhan&color=00D9FF&style=for-the-badge&label=PROFILE+VIEWS)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saifullah-khan-b4616225b/)
 [![Gmail](https://img.shields.io/badge/Gmail-Say_Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sksaifullahkhan1506@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/itsSaifullahkhan)
@@ -98,57 +97,18 @@ Collaborate on cloud-native solutions and data infrastructure optimization acros
 
 <br/>
 
-## 🌟 Featured Projects
-
-### 🔷 Real-Time Crypto Fraud Detection Platform
-`Databricks` `PySpark` `Azure` `Delta Lake` `Unity Catalog` `MLflow`
-
-Built a Medallion Lakehouse pipeline with Bronze, Silver, and Feature layers using Delta Lake and Unity Catalog — engineered 55 fraud features, benchmarked 2 models, and tracked 5+ metrics in MLflow for reproducible, low-latency fraud scoring.
-
-### 💙 Azure Crypto Data Lakehouse Platform
-`Azure Event Hubs` `ADLS Gen2` `Databricks` `dbt` `Spark` `Dlt` `Kestra`
-
-Designed a 24/7 Azure lakehouse across 3 Medallion layers handling live Binance WebSocket streams and scheduled batch API ingestion, with dbt Silver/Gold models and quality gates.
-
-### ⚡ Snowflake CDC & SCD Data Warehouse
-`Snowflake` `AWS S3` `EC2` `NiFi` `Docker` `SQL`
-
-Built a near-real-time AWS-to-Snowflake pipeline with NiFi-driven ingestion, Snowpipe auto-loading, 1-minute Snowflake Tasks, and MERGE-based CDC with SCD Type 1/2 history handling.
-
-> 🔗 *Replace the headings above with links to each repo once public.*
-
-<br/>
-
 ## 📜 Certifications
 
-<table>
-<tr><td>
-
-🏅 **5x Snowflake Badge Holder**
-- Snowflake Data Warehouse Badge
-- Snowflake Data Lake Architecture Badge
-- Snowflake Performance Optimization Badge
-- Snowflake Data Applications Badge
-- Snowflake Data Engineering Badge
-
-</td></tr>
-<tr><td>
-
-✅ **HackerRank Python Certified**
-☁️ **Cloud Data Engineering Certificate** — *Saylani Mass IT Training*
-🧩 **Microsoft Fabric Data Engineer** — *Microsoft*
-
-</td></tr>
-</table>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Snowflake-5x_Badges-29B5E8?style=flat-square&logo=snowflake&logoColor=white" />
-<img src="https://img.shields.io/badge/HackerRank-Python_Certified-2EC866?style=flat-square&logo=hackerrank&logoColor=white" />
-<img src="https://img.shields.io/badge/Saylani-Cloud_Data_Engineering-orange?style=flat-square" />
-<img src="https://img.shields.io/badge/Microsoft-Fabric_Data_Engineer-0078D4?style=flat-square&logo=microsoft&logoColor=white" />
-
-</div>
+| Certification                              | Issuer                     | Category            |
+| ------------------------------------------- | ---------------------------- | ---------------------- |
+| Snowflake Data Warehousing                   | Snowflake                    | Cloud Data Warehousing |
+| Snowflake Data Lake Architecture             | Snowflake                    | Data Lake Design       |
+| Snowflake Performance Optimization           | Snowflake                    | Query & Pipeline Tuning|
+| Snowflake Data Applications                  | Snowflake                    | Application Development|
+| Snowflake Data Engineering                   | Snowflake                    | Data Engineering       |
+| Microsoft Fabric Data Engineer               | Microsoft                    | Cloud Data Engineering |
+| Cloud Data Engineering & Python Programming  | Saylani Mass IT Training     | Data Engineering       |
+| Python (Certified)                           | HackerRank                   | Programming            |
 
 <br/>
 
@@ -156,19 +116,6 @@ Built a near-real-time AWS-to-Snowflake pipeline with NiFi-driven ingestion, Sno
 
 - 👨‍💻 **Co-Head (Tech Team)** at **AWS Cloud Club**
 - 🤝 Active contributor to tech workshops, hackathons, and cloud community initiatives
-
-<br/>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=itsSaifullahkhan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsSaifullahkhan&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=itsSaifullahkhan&theme=tokyonight&hide_border=true" />
-
-</div>
 
 <br/>
 
